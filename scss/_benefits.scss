@@ -1,0 +1,87 @@
+@use 'functions' as f;
+
+// benefits
+// benefits__block
+// benefits__icon
+// benefits__text-block
+// h3
+// p
+
+.benefits{
+
+    padding-block: f.rem(56);
+    padding-inline: f.rem(24);
+    background: linear-gradient(to right, hsla(183, 95%, 92%, 0%) 0%, hsla(216, 95%, 92%, 0.25) 100%);
+
+    @media (min-width: 640px) and (max-width: 1160px) {
+        padding-inline: 0;
+    }
+
+    @media (width > 1160px) {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: f.rem(32);
+        padding-inline: f.rem(141) f.rem(103);
+        margin-right: f.rem(38);
+        border-radius: 35px;
+        padding-block: f.rem(92.5);
+    }
+
+    &__block{
+        @media (min-width: 640px) and (max-width: 1160px) {
+        // @media (min-width: 640px) and (max-width: 1160px) {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: f.rem(40);
+            margin-inline: f.rem(39);
+        }
+
+        @media (width > 1160px) {
+            width: 40ch;
+        }
+
+    }
+
+    &__block:not(:last-of-type){
+        margin-block-end: f.rem(40);
+
+        @media (width > 1160px){
+        margin-block-end: 0;
+        }
+    }
+
+
+
+    &__icon{
+        margin-block-end: f.rem(32);
+
+        @media (min-width: 640px) and (max-width: 1160px) {
+            margin-block-end: 0;
+        }
+
+        @media (width > 1160px) {
+            margin-block-end: f.rem(46.5);
+        }
+    }
+    
+    &__text-block{
+
+        & h3 {
+            font-weight: var(--text-4-font-weight);
+            line-height: var(--text-4-line-height);
+            letter-spacing: var(--text-4-letter-spacing);
+            color: var(--c-blue-900);
+            font-size: f.rem(24);
+            margin-block-end: f.rem(24);
+        }
+
+        & p {
+            font-weight: var(--text-6-font-weight-regular);
+            line-height: var(--text-6-line-height);
+            color: var(--c-grey-500);
+            font-size: f.rem(16);
+        }
+    }
+}

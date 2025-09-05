@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+  </head>
+  <body>
+    <main>
+      <section class="header">
+        <div class="header__background"></div>
+        <div class="header__intro">
+          <img class="header__logo" src="./img/logo.svg" alt="Logo" width="58.75" width="58.75">
+          <h1 class="header__title">Body Mass Index Calculator</h1>
+          <p class="header__description">
+            Better understand your weight in relation to your height using our 
+            body mass index (BM) calculator. While BMI is not the sole determinant 
+            of a healthy weight, it offers a valuable starting point to evaluate 
+            your overall health and well-being.
+          </p>
+        </div>
+
+        <div class="header__metrics">
+          <h3 class="header__cta">Enter your details below</h3>
+
+          <div class="header__checkboxes">
+            
+            <div>
+              <div class="header__custom-checkbox">
+                <!-- id has to match "for" value -->
+                <input class="header__checkbox" type="radio" name="unit-selector" id="metric" checked>
+                <label class="header__checkbox-label" for="metric">Metric</label>
+              </div>
+            </div>
+
+            <div>
+              <div class="header__custom-checkbox">
+                <!-- id has to match "for" value -->
+                <input class="header__checkbox" type="radio" name="unit-selector" id="imperial">
+                <label class="header__checkbox-label imperial" for="imperial">Imperial</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="header__inputs">
+            
+            <div class="header__inputs-metric">
+              <!-- METRIC HEIGHT -->
+              <!-- <label class="header__height" for="height">Height</label>
+              <div class="header__input-block height">
+                <input class="header__input" type="number" id="height" placeholder="cm" value="0">
+                <span class="header__placehoder">cm</span>
+              </div> -->
+              <!-- METRIC WEIGHT -->
+              <!-- <label class="header__weight" for="weight">Weight</label>
+              <div class="header__input-block">
+                <input class="header__input" type="number" id="weight" placeholder="kg" value="0">
+                <span class="header__placehoder">kg</span>
+              </div> -->
+
+            </div>
+
+            <div class="header__inputs-imperial">
+
+              <!-- Imperial ft & in -->
+              <!-- <label class="header__height" for="height">Height</label>
+              <div class="header__ft-in">
+                <div class="header__input-block imperial">
+                  <input class="header__input" type="number" id="height" placeholder="ft" value="0">
+                  <span class="header__placehoder">ft</span>
+                </div>
+                <div class="header__input-block imperial">
+                  <input class="header__input" type="number" id="height" placeholder="in" value="0">
+                  <span class="header__placehoder">in</span>
+                </div>
+              </div> -->
+              
+              <!-- <label class="header__weight" for="weight">Weight</label> -->
+              <!-- Imperial st & lbs -->
+              <!-- <div class="header__st-lbs">                
+                <div class="header__input-block imperial">
+                  <input class="header__input" type="number" id="weight-st" placeholder="st" value="0">
+                  <span class="header__placehoder">st</span>
+                </div>
+                <div class="header__input-block imperial">
+                  <input class="header__input" type="number" id="weight-lbs" placeholder="lbs" value="0">
+                  <span class="header__placehoder">lbs</span>
+                </div>
+              </div> -->
+
+            </div>
+            
+          </div>
+          <div class="header__results">
+            <!-- <h3 class="header__welcome-text-h3">Welcome!</h3>
+            <p class="header__welcome-text-p">Enter your height and weight and you’ll see your BMI result here</p>
+            <div class="header__calculations">
+              <div class="header__calculations-first-block">
+                <p class="header__bmi">Your BMI is...</p>
+                <span class="header__result">23.4</span>
+              </div>
+              <p class="header__conclusion">Your BMI suggests you're a healthy weight. Your ideal weight is between <span>63.3kgs - 85.2kgs.</span></p>
+            </div> -->
+          </div>
+        </div>
+      </section>
+
+      <section class="meaning">
+        <img src="img/pattern-curved-line-left.svg" alt="decor" class="meaning__decor">
+        <div class="meaning__block">
+          <img class="meaning__image" src="img/image-man-eating.webp" alt="man eating"  width="564" width="100%">
+          <div class="meaning__text-block">
+            <h2>What your BMI result means</h2>
+            <p>A BMI range of 18.5 to 24.9 is considered a 'healthy weight.' Maintaining a healthy weight may lower your chances of experiencing health issues later on, such as obesity and type 2 diabetes. Aim for a nutritious diet with reduced fat and sugar content, incorporating ample fruits and vegetables. Additionally, strive for regular physical activity, ideally about 30 minutes daily for five days a week.</p>
+          </div>
+        </div>        
+      </section>
+
+      <section class="benefits">
+        <div class="benefits__block">
+          <img class="benefits__icon" src="img/icon-eating.svg" alt="icon eating" width="64" height="64">
+          <div class="benefits__text-block">
+            <h3>Healthy eating</h3>
+            <p>Healthy eating promotes weight control, disease prevention, better digestion, immunity, mental clarity, and mood.</p>
+          </div>
+        </div>
+
+        <div class="benefits__block">
+          <img class="benefits__icon" src="img/icon-exercise.svg" alt="icon exercise" width="64" height="64">
+          <div class="benefits__text-block">
+            <h3>Regular exercise</h3>
+            <p>Exercise improves fitness, aids weight control, elevates mood, and reduces disease risk, fostering wellness and longevity.</p>
+          </div>
+        </div>
+
+        <div class="benefits__block">
+          <img class="benefits__icon" src="img/icon-sleep.svg" alt="icon moon" width="64" height="64">
+          <div class="benefits__text-block">
+            <h3>Adequate sleep</h3>
+            <p>Sleep enhances mental clarity, emotional stability, and physical wellness, promoting overall restoration and rejuvenation.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="limitations">
+
+        <img src="img/pattern-curved-line-right.svg" alt="decoration" class="limitations__decor">
+
+        <div class="limitations__header">
+          <h2>Limitations of BMI</h2>
+          <p>Although BMI is often a practical indicator of healthy weight, it is not suited for every person. Specific groups should carefully consider their BMI outcomes, and in certain cases, the measurement may not be beneficial to use.</p>
+        </div>        
+        
+        <div class="limitations__block first">
+          <div class="limitations__wrapper">
+            <img class="limitations__icon" src="img/icon-gender.svg" alt="gender icon">
+            <h4>Gender</h4>
+          </div>
+          <p>The development and body fat composition of girls and boys vary with age. Consequently, a child's age and gender are considered when evaluating their BMI.</p>
+        </div>
+
+        <div class="limitations__block second">
+          <div class="limitations__wrapper">
+            <img class="limitations__icon" src="img/icon-age.svg" alt="gender icon">
+            <h4>Age</h4>
+          </div>
+          <p>In aging individuals, increased body fat and muscle loss may cause BMI to underestimate body fat content.</p>
+        </div>
+
+        <div class="limitations__block third">
+          <div class="limitations__wrapper">
+            <img class="limitations__icon" src="img/icon-muscle.svg" alt="gender icon">
+            <h4>Muscle</h4>
+          </div>
+          <p>BMI may misclassify muscular individuals as overweight or obese, as it doesn't differentiate muscle from fat.</p>
+        </div>
+
+        <div class="limitations__block fourth">
+          <div class="limitations__wrapper">
+            <img class="limitations__icon" src="img/icon-pregnancy.svg" alt="gender icon">
+            <h4>Pregnancy</h4>
+          </div>
+          <p>Expectant mothers experience weight gain due to their growing baby. Maintaining a healthy pre-pregnancy BMI is advisable to minimise health risks for both mother and child.</p>
+        </div>
+
+        <div class="limitations__block fifth">
+          <div class="limitations__wrapper">
+            <img class="limitations__icon" src="img/icon-race.svg" alt="gender icon">
+            <h4>Race</h4>
+          </div>
+          <p>Certain health concerns may affect individuals of some Black and Asian origins at lower BMIs than others. To learn more, it is advised to discuss this with your GP or practice nurse.</p>
+        </div>
+
+      </section>
+
+
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

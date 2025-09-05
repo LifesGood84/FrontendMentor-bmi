@@ -1,0 +1,102 @@
+@use 'functions' as f;
+
+.meaning{
+
+    margin-block-end: f.rem(62);
+    position: relative;
+
+    @media (min-width: 640px) and (max-width: 1160px) {
+        margin-block-end: f.rem(96);
+    }
+
+    @media (width > 1160px) {
+        margin-block-start: f.rem(51);
+        margin-block-end: f.rem(86);
+    }
+  
+    &__block{
+  
+        @media (min-width: 640px) and (max-width: 1160px) {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: f.rem(72);
+            margin-right: f.rem(42);
+        }
+
+        @media (width > 1160px) {
+            margin-right: 0;
+            display: grid;
+            grid-template-columns:
+                108px
+                repeat(12, calc((100% - 280px - 32px * 11) / 12))
+                108px;
+            column-gap: 32px;
+        }
+    }
+
+    &__image{
+        height: auto;
+        width: 100%;
+
+        @media (min-width: 640px) and (max-width: 1160px) {
+            height: 411px;
+            margin-left: -15.5%;
+        }
+
+         @media (width > 1160px) {
+            grid-column: 2 / 8;
+         }
+
+    }
+
+    &__text-block{
+        margin-inline: f.rem(24);
+
+        @media (min-width: 640px) and (max-width: 1160px) {
+            margin-inline: 0;
+            // min-width: 331px;
+        }
+
+        @media (width > 1160px) {
+            margin-inline: 0;
+            grid-column: 9 / -2;
+            align-self: flex-end;
+            margin-block-end: f.rem(43);
+         }
+
+        & h2{
+            font-size: #{clamp(f.rem(32), 0.04081632653061229rem + 4.081632653061225vw, f.rem(48))};            
+            font-weight: var(--text-3-font-weight);
+            line-height: var(--text-3-line-height);
+            letter-spacing: var(--text-3-letter-spacing);
+            color: var(--c-blue-900);
+            margin-block-start: f.rem(48);
+            margin-block-end: f.rem(32);
+
+            @media (min-width: 640px) {
+                margin-block-start: 0;
+            }
+        }
+
+        & p{
+            font-size: f.rem(16);
+            font-weight: var(--text-6-font-weight-regular);
+            line-height: var(--text-6-line-height);
+            color: var(--c-grey-500);
+        }
+    }
+
+    &__decor{
+        display: none;
+
+        @media(width> 1160px) {
+            display: block;
+            position: absolute;
+            top: -51px;
+            right: 11%;
+            height: clamp(6.25rem, -19.901785714285715rem + 36.07142857142857vw, 12.5625rem);
+            width: auto;
+        }
+    }
+}
